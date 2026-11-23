@@ -55,7 +55,13 @@
 </tr>
 
 <tr>
-<td align="center"><h2><strong>n8n</strong></h2></td>
+<td align="center"><h2><strong>n8n-docs</strong></h2></td>
+<td align="center">Workflow Improvements</td>
+<td align="center">✅ <strong>1 PR Merged</strong></td>
+</tr>
+
+<tr>
+<td align="center"><h2><strong>n8n-io</strong></h2></td>
 <td align="center">Workflow Improvements</td>
 <td align="center">✅ <strong>1 PR Merged</strong></td>
 </tr>
@@ -68,7 +74,7 @@
 
 <br/>
 
-<h3>44+ Merged Pull Requests • 4 Open Source Projects </h3>
+<h3>45+ Merged Pull Requests • 5 Open Source Projects </h3>
 
 </div>
 
