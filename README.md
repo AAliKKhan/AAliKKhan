@@ -66,6 +66,12 @@
 <td align="center">✅ <strong>1 PR Merged</strong></td>
 </tr>
 
+<tr>
+<td align="center"><h2><strong>Deepset-ai/haystack</strong></h2></td>
+<td align="center">LLM Generationn Improvements</td>
+<td align="center">✅ <strong>1 PR Merged</strong></td>
+</tr>
+
 </table>
 
 <br/>
