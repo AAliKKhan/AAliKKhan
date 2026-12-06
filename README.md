@@ -80,7 +80,7 @@
 
 <br/>
 
-<h3>45+ Merged Pull Requests • 5 Open Source Projects </h3>
+<h3>46+ Merged Pull Requests • 6 Open Source Projects </h3>
 
 </div>
 
