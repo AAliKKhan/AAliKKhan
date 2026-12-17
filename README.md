@@ -27,24 +27,37 @@
 
 <div align="center">
 
-### Open Source
+<h3>Open Source</h3>
 
-**46+** merged pull requests across **6** open source projects
+<p><sub><b>46</b> merged pull requests &nbsp;·&nbsp; <b>6</b> projects</sub></p>
+
+<table>
+<tr>
+<th width="420" align="left">Project</th>
+<th width="180" align="right">Merged PRs</th>
+</tr>
+<tr><td>OpenAI SDK</td><td align="right"><code>6</code></td></tr>
+<tr><td>Google ADK</td><td align="right"><code>33</code></td></tr>
+<tr><td>OpenClaw</td><td align="right"><code>4</code></td></tr>
+<tr><td>n8n-docs</td><td align="right"><code>1</code></td></tr>
+<tr><td>n8n-io</td><td align="right"><code>1</code></td></tr>
+<tr><td>deepset-ai/haystack</td><td align="right"><code>1</code></td></tr>
+</table>
 
 <br/>
 
-### Certifications
+<h3>Certifications</h3>
 
 <table>
 <tr>
 <td width="50%" align="center" valign="top">
-<img src="./assets/certificates/agentic-ai-certificate.jpg" width="100%" alt="Agentic AI certificate" />
+<img src="./assets/certificates/agentic-ai-certificate.jpg" width="360" alt="Agentic AI certificate" />
 <br/><br/>
 <strong>Agentic AI</strong><br/>
 <sub>PIAIC</sub>
 </td>
 <td width="50%" align="center" valign="top">
-<img src="./assets/certificates/mcp-certificate.jpg" width="100%" alt="Model Context Protocol certificate" />
+<img src="./assets/certificates/mcp-certificate.jpg" width="360" alt="Model Context Protocol certificate" />
 <br/><br/>
 <strong>Model Context Protocol</strong><br/>
 <sub>PIAIC</sub>
@@ -52,13 +65,13 @@
 </tr>
 <tr>
 <td width="50%" align="center" valign="top">
-<img src="./assets/certificates/prompt-context-eng-certificate.jpg" width="100%" alt="Prompt and Context Engineering certificate" />
+<img src="./assets/certificates/prompt-context-eng-certificate.jpg" width="360" alt="Prompt and Context Engineering certificate" />
 <br/><br/>
 <strong>Prompt &amp; Context Engineering</strong><br/>
 <sub>PIAIC</sub>
 </td>
 <td width="50%" align="center" valign="top">
-<img src="./assets/certificates/1784045527547.jfif" width="100%" alt="Data Science certificate" />
+<img src="./assets/certificates/1784045527547.jfif" width="360" alt="Data Science certificate" />
 <br/><br/>
 <strong>Data Science</strong><br/>
 <sub>NED University of Engineering &amp; Technology</sub>
